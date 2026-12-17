@@ -245,3 +245,27 @@ textarea {
   }
 }
 
+body {
+  background-color: blueviolet;
+  font-family: Arial, sans-serif;
+}
+h1{
+  color: blue;
+  font-size: 32px;
+  text-align: center;
+}
+h2{
+  color: #2aa530;
+
+  font-size: 24px;
+}
+p{
+  color: #333333;
+  font-size: 16px;
+  background-color: aqua;
+  margin: 20px;
+  padding: 20px;
+  border: 3px solid black;
+  border-radius: 10px;
+
+}
