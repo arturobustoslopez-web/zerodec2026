@@ -29,7 +29,7 @@ const conversionRate= conversions/visitors*100;
 
 console.log("conversionRate:"+conversionRate+"%");
 */
-
+/*
 const budget=5000;
 const clicks= 2500;
 const conversions=100;
@@ -49,9 +49,67 @@ console.log("Roas:"+roas+"x");
 console.log("Average Conversion Value:" + conversionValue+ "kr");
 console.log("Revenue minus ad spend: "+difference+"kr");
 
+*/
+/*
+let score=100;
+score +=50;
+score -=25;
+console.log(score);
+*/
+
+/*
+let score=10;
+score= score * 3;
+score =score / 2;
+console.log(score);
+
+ */
+/*
+let count=15;
+count +=5;
+console.log(count);
+*/
+/*
+let a=10;
+let b=5;
+console.log(a+b*2);
+
+ */
+/*
+let score=100;
+if (score>100) {console.log ("You win"); } else { console.log("keep playing!");}
+
+ */
+/*
+let score=50;
+if (score<100) {score+=25;
+}
+
+if (score>50) {score*=2;
+}
+console.log(score);
+
+ */
+/*
+function add(a,b) {
+  return a+b;
+}
+console.log(add(2,3));
 
 
+ */
+/*
+let count=0;
+function increaseNumber(increment){
+  count += increment;
+}
 
+increaseNumber (500);
+increaseNumber (200);
+increaseNumber (100);
+console.log(count);
+*/
 
-
-
+for (let i=0; i <3;i++){
+  console.log(i);
+}
